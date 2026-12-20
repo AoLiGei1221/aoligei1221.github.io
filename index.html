@@ -2,26 +2,33 @@
 <!--
 	Template by HTML5 UP, Edited by haoqian Cai
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>Frank Zhang | Core Developer at Humanly</title>
+		<title>Frank Zhang | Systems Engineering at the University of Pennsylvania</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="description" content="Frank Zhang is a Computer Science student at the University of Toronto and a Core Developer at Humanly." />
-		<link rel="icon" href="images/me.png" type="image/png" />
+		<meta name="description" content="Frank Zhang is an MSE student in Systems Engineering at the University of Pennsylvania interested in backend engineering and distributed systems." />
+		<link rel="icon" href="data:," />
 		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="assets/css/custom.css" />
+		<link rel="stylesheet" href="assets/css/custom.css?v=5" />
 	</head>
 	<body class="is-preload">
 		<!-- Header -->
 			<header id="header">
 				<div class="inner">
-					<a href="#about" class="image avatar" aria-label="About Frank Zhang"><img src="images/me.png" alt="Portrait of Haoqian Zhang" /></a>
-					<h1 class="sidebar-identity">
-						<strong>Frank Zhang</strong>
-						<span>Core Developer @ Humanly</span>
-						<span>Computer Science · University of Toronto</span>
-					</h1>
+					<div class="profile">
+						<div class="profile-photo">
+							<img src="images/frank_zhang.jpg" alt="Portrait of Frank Zhang" width="990" height="794" />
+						</div>
+						<div class="profile-info">
+							<h1><strong>Frank Zhang</strong></h1>
+							<ul class="profile-details">
+								<li><span class="icon solid fa-graduation-cap" role="img" aria-label="Education"></span>University of Pennsylvania</li>
+								<li><span class="icon solid fa-map-marker-alt" role="img" aria-label="Location"></span>Philadelphia, PA</li>
+								<li><span class="icon solid fa-envelope" role="img" aria-label="Email"></span><a href="mailto:haoqianz@engineering.upenn.edu">haoqianz@<wbr>engineering.upenn.edu</a></li>
+							</ul>
+						</div>
+					</div>
 					<nav class="site-nav" aria-label="Primary navigation">
 						<a href="#about">About</a>
 						<a href="#experience">Experience</a>
@@ -35,18 +42,13 @@
 			</header>
 		<!-- Main -->
 			<div id="main">
-				<section id="about">
-					<p class="eyebrow">Haoqian (Frank) Zhang</p>
-					<header class="major">
-						<h2 class="hero-title">Building dependable systems and human-centered AI tools.</h2>
-					</header>
-					<p class="hero-role">
-						Core Developer at <a href="https://github.com/WriteHumanly/humanly" target="_blank" rel="noopener noreferrer">Humanly</a>
-						<span aria-hidden="true">·</span>
-						Computer Science at the University of Toronto
-					</p>
+				<section id="about" aria-label="About Frank Zhang">
 					<p class="intro-copy">
-						I’m a Computer Science student at the University of Toronto and a Core Developer at Humanly, previously a Software Engineer at Scholars Portal. I’m interested in backend engineering, distributed systems, databases, and AI agents.
+						I am an MSE student in Systems Engineering at the University of Pennsylvania.
+						Previously, I worked as a student researcher with <a href="https://jiaxin-pei.github.io/" target="_blank" rel="noopener noreferrer">Jiaxin Pei</a> at <a href="https://hai.stanford.edu/" target="_blank" rel="noopener noreferrer">Stanford HAI</a>
+						and as a software developer with Jayanthy Chengan at <a href="https://scholarsportal.info/" target="_blank" rel="noopener noreferrer">Scholars Portal</a>.
+						I earned my B.Sc. in Computer Science from the <a href="https://www.utoronto.ca/" target="_blank" rel="noopener noreferrer">University of Toronto</a>.
+						I’m interested in backend engineering, distributed systems, databases, and cloud computing.
 					</p>
 					<ul class="actions hero-actions">
 						<li><a href="assets/Frank_s_Resume.pdf" class="button primary">View Resume</a></li>
@@ -55,25 +57,22 @@
 				</section>
 
 				<section id="experience">
-					<div class="section-heading">
-						<p class="section-kicker">Professional Background</p>
-						<h2>Experience</h2>
-					</div>
+					<h2 class="section-heading">Experience</h2>
 					<div class="experience-list">
 						<article class="experience-item">
 							<div class="experience-company">
 								<p class="experience-status">Current</p>
-								<h3>Humanly</h3>
+								<h3>Stanford HAI</h3>
 							</div>
 							<div class="experience-details">
-								<h3>Core Developer</h3>
+								<h3>Software Developer Intern</h3>
 								<p>Developing a configurable and traceable environment for human–AI collaborative writing, with a focus on backend systems, AI agent workflows, and developer tooling.</p>
 								<a class="text-link" href="https://github.com/WriteHumanly/humanly" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
 							</div>
 						</article>
 						<article class="experience-item">
 							<div class="experience-company">
-								<p class="experience-status">September 2026–April 2027</p>
+								<p class="experience-status"><time datetime="2026-09">Sep 2026</time> – <time datetime="2027-04">Apr 2027</time></p>
 								<h3>Apache Superset</h3>
 							</div>
 							<div class="experience-details">
@@ -85,23 +84,42 @@
 
 						<article class="experience-item">
 							<div class="experience-company">
-								<p class="experience-status">Previously</p>
+								<p class="experience-status"><time datetime="2023-09">Sep 2023</time> – <time datetime="2024-09">Sep 2024</time></p>
 								<h3>Scholars Portal</h3>
 							</div>
 							<div class="experience-details">
-								<h3>Software Engineer</h3>
-								<p>Contributed to production systems and practical web applications in an academic library environment.</p>
+								<h3>Software Engineer Intern</h3>
+								<p>Built a search interface in Angular that lets researchers share filtered results by copying the URL. Extended Apache NiFi workflows to join data from multiple PostgreSQL tables before loading it into MarkLogic, saving about three hours of work each day.</p>
 							</div>
 						</article>
 					</div>
 				</section>
 
 				<section id="projects">
-					<div class="section-heading">
-						<p class="section-kicker">Selected Work</p>
-						<h2>Recent Projects</h2>
-					</div>
+					<h2 class="section-heading">Recent Projects</h2>
 					<div class="project-list">
+						<article class="project-row">
+							<div class="project-title">
+								<p class="project-tag">Human–AI Collaboration</p>
+								<h3><a href="https://github.com/WriteHumanly/humanly" target="_blank" rel="noopener noreferrer">Humanly</a></h3>
+							</div>
+							<p class="project-summary">A configurable and traceable environment for collaborative writing with in-platform AI assistance.</p>
+							<div class="card-links">
+								<a href="https://github.com/WriteHumanly/humanly" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+								<a href="https://arxiv.org/abs/2607.21758" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a>
+							</div>
+						</article>
+						<article class="project-row">
+							<div class="project-title">
+								<p class="project-tag">Distributed Systems</p>
+								<h3>PennCloud</h3>
+								<small class="project-note">I keep the source code private to uphold academic integrity.</small>
+							</div>
+							<p class="project-summary">PennCloud is a distributed email and file storage service backed by a custom, partitioned key-value store. I built core components in C++ to replicate data, coordinate servers, detect failures, and elect a new primary. I also implemented crash recovery using checkpoints and log replay.</p>
+							<div class="card-links">
+								<a href="assets/PennCloud_Final_Report_T07.pdf" target="_blank" rel="noopener noreferrer" aria-label="PennCloud final report (PDF)">Report <span aria-hidden="true">↗</span></a>
+							</div>
+						</article>
 						<article class="project-row">
 							<div class="project-title">
 								<p class="project-tag">Networking</p>
@@ -123,26 +141,11 @@
 								<a href="https://github.com/AoLiGei1221/UniLocker" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
 							</div>
 						</article>
-						<article class="project-row">
-							<div class="project-title">
-								<p class="project-tag">Human–AI Collaboration</p>
-								<h3><a href="https://github.com/WriteHumanly/humanly" target="_blank" rel="noopener noreferrer">Humanly</a></h3>
-							</div>
-							<p class="project-summary">A configurable and traceable environment for collaborative writing with in-platform AI assistance.</p>
-							<div class="card-links">
-								<a href="https://github.com/WriteHumanly/humanly" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-								<a href="https://arxiv.org/abs/2607.21758" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a>
-							</div>
-						</article>
 					</div>
 				</section>
 
 				<section id="publications">
-					<div class="section-heading">
-						<p class="section-kicker">Research</p>
-						<h2>Publications</h2>
-						<p>Work on trustworthy, traceable, and practical human–AI collaboration.</p>
-					</div>
+					<h2 class="section-heading">Publications</h2>
 					<article class="content-card publication-card">
 						<div class="card-meta">
 							<span class="meta-pill">2026</span>
@@ -157,12 +160,7 @@
 				</section>
 
 				<section id="open-source">
-					<div class="section-heading has-action">
-						<div>
-							<p class="section-kicker">Engineering</p>
-							<h2>Open Source Contributions</h2>
-						</div>
-					</div>
+					<h2 class="section-heading">Open Source Contributions</h2>
 					<article class="content-card">
 						<p class="project-tag">Apache Superset</p>
 						<h3>Production fixes for a large-scale data visualization platform</h3>
@@ -180,22 +178,19 @@
 				</section>
 
 				<section id="teaching">
-					<div class="section-heading">
-						<p class="section-kicker">University of Toronto</p>
-						<h2>Teaching Experience</h2>
-					</div>
+					<h2 class="section-heading">Teaching at the University of Toronto</h2>
 					<div class="teaching-list">
 						<article class="teaching-item">
 							<div class="teaching-details">
 								<p class="course-code">CSCB58</p>
 								<h3>Computer Organization</h3>
 							</div>
-							<div class="term-links"><span class="term-chip">Winter 2026</span></div>
+							<div class="term-links"><a class="term-chip" href="https://cmsweb.utsc.utoronto.ca/~leeedw12/cscb58/" target="_blank" rel="noopener noreferrer">Winter 2026 <span aria-hidden="true">↗</span></a></div>
 						</article>
 						<article class="teaching-item">
 							<div class="teaching-details">
 								<p class="course-code">STAD80</p>
-								<h3><a href="https://nexais.github.io/stad80/" target="_blank" rel="noopener noreferrer">Analysis of Big Data: Generative Diffusion and Flow Models</a></h3>
+								<h3>Analysis of Big Data: Generative Diffusion and Flow Models</h3>
 							</div>
 							<div class="term-links"><a class="term-chip" href="https://nexais.github.io/stad80/" target="_blank" rel="noopener noreferrer">Winter 2026 <span aria-hidden="true">↗</span></a></div>
 						</article>
@@ -221,19 +216,16 @@
 				</section>
 
 				<section id="contact">
-					<div class="section-heading">
-						<p class="section-kicker">Contact</p>
-						<h2>Get in Touch</h2>
-					</div>
+					<h2 class="section-heading">Get in Touch</h2>
 					<div class="contact-grid">
 						<div class="contact-copy">
 							<h3>Let’s connect.</h3>
 							<p>Have a question about my work, research, or projects? Send me a note and I’ll get back to you.</p>
-							<p class="contact-email">haoqian[dot]zhang[at]mail.utoronto.ca</p>
+							<p class="contact-email"><a href="mailto:haoqianz@engineering.upenn.edu">haoqianz@engineering.upenn.edu</a></p>
 						</div>
 						<div id="message-board" class="content-card contact-card">
 							<h3>Send a Message</h3>
-							<form id="message-form" class="message-form" action="https://formsubmit.co/haoqian.zhang%40mail.utoronto.ca" method="POST">
+							<form id="message-form" class="message-form" action="https://formsubmit.co/haoqianz%40engineering.upenn.edu" method="POST">
 								<input type="hidden" name="_subject" value="New message from aoligei1221.github.io">
 								<input type="hidden" name="_template" value="table">
 								<input type="hidden" name="_next" value="https://aoligei1221.github.io/#message-board">
