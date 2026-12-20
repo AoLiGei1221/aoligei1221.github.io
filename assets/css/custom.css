@@ -54,46 +54,92 @@ textarea {
 	background-position: center center !important;
 	background-repeat: no-repeat;
 	background-size: cover;
-	padding-bottom: 6em;
-	padding-top: 6em;
+	font-size: min(1em, 1.125rem);
+	overflow-y: auto;
+	padding: clamp(1.5em, 6vh, 6em) 1em;
+	text-align: center;
 }
 
 #header .inner {
 	display: flex;
 	flex-direction: column;
-	align-items: flex-end;
+	align-items: center;
+	margin-bottom: 0;
 }
 
-#header .image.avatar {
-	box-shadow: 0 0 0 0.3em rgba(255, 255, 255, 0.1), 0 0.75em 2em rgba(0, 0, 0, 0.22);
-}
-
-.sidebar-identity {
+.profile {
 	display: flex;
 	flex-direction: column;
-	align-items: flex-end;
-	gap: 0.3em;
-	margin: 0;
+	align-items: center;
+	gap: 1rem;
+	max-width: 100%;
 }
 
-.sidebar-identity strong {
-	font-size: 1.12em;
+.profile-photo {
+	width: 200px;
+	aspect-ratio: 1;
+	flex: none;
+	border-radius: 50%;
+	overflow: hidden;
+}
+
+/* Frame the face and shoulders within the original landscape photo. */
+.profile-photo img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: 4% center;
+	transform: scale(2.5);
+	transform-origin: center 31%;
+}
+
+#header .profile-info h1 {
+	font-size: 1.8em;
+	line-height: 1.2;
+	margin-bottom: 0.5em;
+}
+
+.profile-info strong {
 	font-weight: 600;
 	letter-spacing: 0.01em;
 }
 
-.sidebar-identity span {
-	color: rgba(255, 255, 255, 0.68);
-	display: block;
-	font-size: 0.78em;
+.profile-details {
+	display: grid;
+	gap: 0.65em;
+	color: rgba(255, 255, 255, 0.9);
+	font-size: 0.95em;
 	line-height: 1.45;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	text-align: left;
+}
+
+.profile-details li {
+	display: grid;
+	grid-template-columns: 1.25em minmax(0, 1fr);
+	gap: 0.6em;
+	padding: 0;
+}
+
+.profile-details .icon {
+	color: #a4e6d2;
+	text-align: center;
+}
+
+.profile-details a {
+	color: inherit;
+	border: 0;
+	overflow-wrap: anywhere;
 }
 
 .site-nav,
 .site-nav ul {
 	display: flex;
 	flex-direction: column;
-	align-items: flex-end;
+	align-items: center;
 	gap: 0.45em;
 }
 
@@ -109,9 +155,9 @@ textarea {
 
 .site-nav a {
 	border: 0;
-	color: rgba(255, 255, 255, 0.62);
-	font-size: 0.78em;
-	letter-spacing: 0.035em;
+	color: rgba(255, 255, 255, 0.8);
+	font-size: 1em;
+	letter-spacing: 0.015em;
 	padding: 0.12em 0;
 	position: relative;
 }
@@ -149,40 +195,24 @@ textarea {
 	scroll-margin-top: 2em;
 }
 
-#about .major {
-	margin-bottom: 1.35em;
-}
-
-.eyebrow,
-.section-kicker {
-	color: var(--accent-dark);
-	font-size: 0.72em;
-	font-weight: 600;
-	letter-spacing: 0.14em;
-	line-height: 1.4;
-	margin: 0 0 0.7em;
-	text-transform: uppercase;
-}
-
-.hero-title {
-	font-size: clamp(2em, 3.2vw, 2.7em);
-	letter-spacing: -0.025em;
-	line-height: 1.12;
-	margin-bottom: 0.35em;
-}
-
-.hero-role {
-	color: #555f65;
-	font-size: 1.08em;
-	font-weight: 400;
-	line-height: 1.5;
-	margin-bottom: 1.15em;
+@media screen and (min-width: 981px) {
+	#main > section {
+		font-size: 95%;
+		line-height: 1.75;
+	}
 }
 
 .intro-copy {
-	font-size: 1.04em;
-	line-height: 1.82;
-	max-width: 48em;
+	color: #475158;
+	font-size: 1.12em;
+	line-height: 1.75;
+	max-width: 43em;
+	text-wrap: pretty;
+}
+
+.intro-copy a,
+.contact-email a {
+	color: #24785f;
 }
 
 .hero-actions,
@@ -218,30 +248,11 @@ textarea {
 /* Section headings */
 
 .section-heading {
-	margin-bottom: 1.8em;
-}
-
-.section-heading h2,
-h2.section-heading {
-	font-size: 1.6em;
+	font-size: 1.7em;
 	letter-spacing: -0.015em;
 	line-height: 1.25;
-	margin-bottom: 0.3em;
-}
-
-.section-heading > :last-child {
-	margin-bottom: 0;
-}
-
-.section-heading.has-action {
-	display: flex;
-	align-items: flex-end;
-	justify-content: space-between;
-	gap: 1.5em;
-}
-
-.section-heading.has-action > div > :last-child {
-	margin-bottom: 0;
+	margin-bottom: 1em;
+	text-wrap: balance;
 }
 
 .repository-link {
@@ -403,12 +414,11 @@ h2.section-heading {
 }
 
 .experience-status {
-	color: var(--accent-dark);
-	font-size: 0.68em;
+	color: #24785f;
+	font-size: 0.875em;
 	font-weight: 600;
-	letter-spacing: 0.08em;
+	line-height: 1.7;
 	margin-bottom: 0.4em;
-	text-transform: uppercase;
 }
 
 .experience-company h3,
@@ -423,17 +433,19 @@ h2.section-heading {
 	margin-bottom: 0.65em;
 }
 
+/* Keep every summary aligned, even when a project has no links. */
 .project-list {
 	display: grid;
-	gap: 2.15em;
+	grid-template-columns: minmax(12em, 30%) minmax(0, 1fr) max-content;
+	gap: 2.15em 1.5em;
 }
 
 .project-row {
 	display: grid;
-	grid-template-columns: minmax(13em, 0.9fr) minmax(0, 1.25fr) auto;
-	align-items: center;
-	gap: 1.5em;
-	padding: 0;
+	grid-column: 1 / -1;
+	grid-template-columns: subgrid;
+	align-items: start;
+	row-gap: 0.65em;
 }
 
 .project-title {
@@ -453,6 +465,14 @@ h2.section-heading {
 .project-summary {
 	line-height: 1.65;
 	margin: 0;
+}
+
+.project-note {
+	display: block;
+	font-size: 0.85em;
+	line-height: 1.45;
+	margin-top: 0.5em;
+	text-wrap: pretty;
 }
 
 .project-tag {
@@ -609,7 +629,7 @@ a.term-chip:focus-visible {
 
 .contact-grid {
 	display: grid;
-	grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+	grid-template-columns: minmax(14.5em, 0.72fr) minmax(0, 1.28fr);
 	align-items: start;
 	gap: 3em;
 }
@@ -632,7 +652,7 @@ a.term-chip:focus-visible {
 
 .form-row {
 	display: grid;
-	grid-template-columns: repeat(2, minmax(0, 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(12em, 1fr));
 	gap: 1em;
 }
 
@@ -727,13 +747,28 @@ a.term-chip:focus-visible {
 }
 
 @media screen and (max-width: 1200px) {
-	.project-row {
+	.project-list {
 		grid-template-columns: minmax(12em, 0.8fr) minmax(0, 1.2fr);
 	}
 
 	.project-row .card-links {
 		grid-column: 2;
 		justify-content: flex-start;
+	}
+}
+
+@media screen and (min-width: 981px) and (max-height: 850px) {
+	#header {
+		padding-block: 1.25em;
+	}
+
+	.site-nav {
+		gap: 0.15em;
+		margin-top: 1.25em;
+	}
+
+	.site-nav a {
+		line-height: 1.5;
 	}
 }
 
@@ -746,9 +781,10 @@ a.term-chip:focus-visible {
 		padding-top: 4.25em;
 	}
 
-	#header .inner,
-	.sidebar-identity {
-		align-items: center;
+	.profile {
+		flex-direction: row;
+		gap: 2rem;
+		text-align: left;
 	}
 
 	.site-nav,
@@ -757,6 +793,7 @@ a.term-chip:focus-visible {
 		align-items: center;
 		justify-content: center;
 		flex-wrap: wrap;
+		column-gap: 0.9em;
 	}
 
 	.site-nav a::after {
@@ -784,15 +821,21 @@ a.term-chip:focus-visible {
 	}
 }
 
+@media screen and (max-width: 767px) {
+	.profile {
+		gap: 1rem;
+	}
+
+	.profile-photo {
+		width: 140px;
+	}
+}
+
 /* Small: content cards and forms become a single, comfortable column. */
 
 @media screen and (max-width: 736px) {
 	#header {
 		padding: 3.25em 1.5em;
-	}
-
-	#header .image.avatar {
-		width: 5.75em;
 	}
 
 	#main {
@@ -804,10 +847,6 @@ a.term-chip:focus-visible {
 		padding-top: 2.75em;
 	}
 
-	.hero-title {
-		font-size: clamp(1.85em, 8vw, 2.25em);
-	}
-
 	.intro-copy {
 		font-size: 1em;
 	}
@@ -817,20 +856,9 @@ a.term-chip:focus-visible {
 		grid-template-columns: 1fr;
 	}
 
-	.section-heading.has-action {
-		align-items: flex-start;
-		flex-direction: column;
-		gap: 0.9em;
-	}
-
-	.project-row {
-		grid-template-columns: 1fr;
-		gap: 0.65em;
-		padding: 0;
-	}
-
 	.project-list {
-		gap: 1.85em;
+		grid-template-columns: minmax(0, 1fr);
+		row-gap: 1.85em;
 	}
 
 	.experience-item {
@@ -880,19 +908,15 @@ a.term-chip:focus-visible {
 
 @media screen and (max-width: 480px) {
 	#header {
-		padding: 2.75em 1.25em;
+		padding: 2.5em 1em;
 	}
 
-	#header .image.avatar {
-		width: 5.15em;
+	#header .profile-info h1 {
+		font-size: 1.55rem;
 	}
 
-	.sidebar-identity strong {
-		font-size: 1em;
-	}
-
-	.sidebar-identity span {
-		font-size: 0.72em;
+	.profile-details {
+		font-size: 0.875rem;
 	}
 
 	.site-nav {
@@ -905,7 +929,7 @@ a.term-chip:focus-visible {
 	}
 
 	.site-nav a {
-		font-size: 0.72em;
+		font-size: 0.92em;
 	}
 
 	#main {
@@ -918,7 +942,8 @@ a.term-chip:focus-visible {
 	}
 
 	.section-heading {
-		margin-bottom: 1.4em;
+		font-size: 1.5em;
+		margin-bottom: 0.9em;
 	}
 
 	.content-card {
@@ -934,6 +959,13 @@ a.term-chip:focus-visible {
 	.term-links,
 	.card-links {
 		gap: 0.45em;
+	}
+}
+
+@media screen and (max-width: 379px) {
+	.profile {
+		flex-direction: column;
+		text-align: center;
 	}
 }
 
